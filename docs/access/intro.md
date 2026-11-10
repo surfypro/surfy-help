@@ -55,6 +55,8 @@ Ils ne sont pas modifiables par l'administrateur Surfy de l'entreprise.<br />
 Chaque rôle d'utilisateur est créé pour un ensemble de fonctionnalités précises.
 L'administrateur Surfy de l'entreprise peut attribuer des fonctionnalités en cumulant des rôles aux différents utilisateurs depuis une liste exhaustive de rôles.
 
+Cliquer sur le lien pour [Consulter les différents rôles utilisateur disponibles](/docs/access/userrole/)
+
 
 ### Attribuer un rôle d'utilisateur
 
