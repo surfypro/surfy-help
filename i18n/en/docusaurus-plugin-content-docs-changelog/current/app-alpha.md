@@ -12,6 +12,22 @@ Most organizations’ day-to-day application remains at [https://app.surfy.pro](
 
 When a release goes to production, only **features** are moved to [What's New](./app.md); the **Fixed bugs** sections are **not** copied to production (they are for the test team during the alpha cycle). This page is then hidden by renaming it to `_app-alpha.md`.
 
+## November 26, 2026
+
+- Floor buttons with no free spot (My planning)
+  - In <LIV code="personWorkingLocation:my-planning" />, when a floor has **no free spot** (desk or parking), the button shows **No desk available** / **No parking available**, then **View bookings on** *floor name*.
+  - The button still opens the **same floor reservation map** (the drawer title follows “View bookings…”).
+
+- Display order on the reservation map
+  - On the **reservation map** (desks and parking), **furniture** (tables, chairs, etc.) follows the **same stacking order** as on the classic floor plan: a chair no longer appears above a table when it does not on the classic plan.
+
+## November 17, 2026
+
+- <LSV code="building:dashboard" />
+  - **Typology groups** tab, on **Surface types by service**, **Distribution of surface types by service**, and **m²/PdT ratio per service**: in the **report data table** toolbar, **Show all again** restores hidden services; if no service is still hidden, it also restores hidden series (rows).
+  - Same toolbar: **Show totals** — bottom Total row: % + m² per visible service; right Total column: m² only. On **m²/PdT ratio per service**, the total is the **number of desks** for visible services (ratios are not summed).
+  - Step-by-step guide: [Building dashboard — typology group reports](/entities/user-guide/spaces/building-dashboard-room-type-group-reports).
+
 ## November 4, 2026 - v3.5.69
 
 - <LSV code="building:dashboard" />

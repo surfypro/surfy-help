@@ -12,6 +12,22 @@ L’application utilisée au quotidien par la plupart des organisations reste su
 
 Lors d’une mise en production, seules les **nouveautés** sont reprises dans la page [Nouveautés](./app.md) ; les sections **Bugs résolus** ne sont **pas** reportées en production (elles servent à la vérification de l’équipe de test pendant le cycle alpha). Cette page est ensuite masquée en la renommant `_app-alpha.md`.
 
+## 26 Novembre 2026
+
+- Boutons d’étage sans place libre (Mon planning)
+  - Dans <LIV code="personWorkingLocation:my-planning" />, lorsqu’un étage n’a **aucune place disponible** (poste ou parking), le bouton affiche **Aucun poste disponible** / **Aucun parking disponible**, puis **Voir les réservations au** *nom de l’étage*.
+  - Le bouton ouvre toujours le **même plan de réservation** de l’étage (le titre du tiroir suit « Voir les réservations… »).
+
+- Ordre d’affichage sur le plan de réservation
+  - Sur le **plan de réservation** (postes et parking), les **meubles** (tables, sièges, etc.) respectent le **même ordre d’empilement** que sur le plan d’étage classique : un siège ne passe plus au-dessus d’une table quand ce n’est pas le cas sur le plan classique.
+
+## 17 Novembre 2026
+
+- <LSV code="building:dashboard" />
+  - Onglet **Groupes de typologie**, sur **Types de surface par service**, **Répartition des types de surface par service** et **Ratio m²/PdT par service** : dans la barre d’outils du **tableau de données du rapport**, **Tout réafficher** restaure les services masqués ; s’il n’y a plus de service masqué, restaure aussi les séries (lignes) masquées.
+  - Même zone : option **Afficher les totaux** — ligne Total (bas) : % + m² par service visible ; colonne Total (droite) : m² seulement. Sur **Ratio m²/PdT par service**, le total porte sur le **nombre de postes** des services visibles (les ratios ne sont pas additionnés).
+  - Guide détaillé : [Dashboard bâtiment — rapports Groupes de typologie](/entities/user-guide/spaces/building-dashboard-room-type-group-reports).
+
 ## 4 Novembre 2026 - v3.5.69
 
 - <LSV code="building:dashboard" />
