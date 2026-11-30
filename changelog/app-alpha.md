@@ -12,6 +12,14 @@ L’application utilisée au quotidien par la plupart des organisations reste su
 
 Lors d’une mise en production, seules les **nouveautés** sont reprises dans la page [Nouveautés](./app.md) ; les sections **Bugs résolus** ne sont **pas** reportées en production (elles servent à la vérification de l’équipe de test pendant le cycle alpha). Cette page est ensuite masquée en la renommant `_app-alpha.md`.
 
+## 30 Novembre 2026
+
+- Personnes · Relations — organigramme
+  - Sur la fiche d’une <OT code="person" />, le panneau **Relations** propose un **organigramme** (lecture seule) centré sur la personne : les **supérieurs** au-dessus, les **subordonnés** en dessous.
+  - Basculez entre **Organigramme** et **Navigateur** hiérarchie. Élargissez l’arbre avec **+**, déplacez-vous et zoomez, **recentrez** sur la personne, et **ouvrez la fiche** d’une autre personne depuis une carte.
+  - Les relations hiérarchiques affichées dépendent de l’**orientation hiérarchique** configurée sur le <OT code="personToPersonType" />.
+  - Guide : [Organigramme personnes (Relations)](/entities/user-guide/human/person-relations-org-chart).
+
 ## 26 Novembre 2026
 
 - Boutons d’étage sans place libre (Mon planning)

@@ -43,6 +43,13 @@ La définition de la relation dans le sens naturel, par exemple entre un père e
 *Nom technique:* ```code```
 <PH code="personToPersonType:code"/>
 
+### Orientation hiérarchique {#hierarchy-orientation}
+
+Indique si ce type de relation forme une hiérarchie managériale et dans quel sens se trouve le supérieur (source ou cible).
+
+*Nom technique:* ```hierarchyOrientation```
+<PH code="personToPersonType:hierarchyOrientation"/>
+
     
 
 
