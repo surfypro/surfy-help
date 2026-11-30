@@ -12,6 +12,14 @@ Most organizations’ day-to-day application remains at [https://app.surfy.pro](
 
 When a release goes to production, only **features** are moved to [What's New](./app.md); the **Fixed bugs** sections are **not** copied to production (they are for the test team during the alpha cycle). This page is then hidden by renaming it to `_app-alpha.md`.
 
+## November 30, 2026
+
+- People · Relations — org chart
+  - On a <OT code="person" /> profile, the **Relations** panel offers a read-only **org chart** centered on that person: **managers** above, **reports** below.
+  - Switch between **Org chart** and the hierarchy **Browser**. Expand with **+**, pan and zoom, **recenter** on the person, and **open someone’s profile** from a card.
+  - Which hierarchical relationships appear depends on the **hierarchical orientation** set on the <OT code="personToPersonType" />.
+  - Guide: [People org chart (Relations)](/entities/user-guide/human/person-relations-org-chart).
+
 ## November 26, 2026
 
 - Floor buttons with no free spot (My planning)

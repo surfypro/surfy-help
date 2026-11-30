@@ -43,6 +43,13 @@ The definition of relationship in the natural sense, for example between a fathe
 *Technical name:* ```code```
 <PH code="personToPersonType:code"/>
 
+### Hierarchical orientation {#hierarchy-orientation}
+
+Indicates whether this type of relationship forms a managerial hierarchy and in which direction the superior is located (source or target).
+
+*Technical name:* ```hierarchyOrientation```
+<PH code="personToPersonType:hierarchyOrientation"/>
+
     
 
 
