@@ -1,19 +1,17 @@
 ---
 sidebar_position: 5
-sidebar_label: Desk release on absence
+sidebar_label: Release your desk
 ---
 
-# Static-assignment desk release on absence
+# Release your desk
 
-When **everyone** assigned to a fixed desk is away for the **full day** (leave, off-site, or remote work), and both the company and the desk are set up for it, colleagues can **book that desk for that day** — without changing the fixed assignment or turning the desk into permanent flex.
-
-This is called a **desk released by absence**.
+When a fixed desk is **releasable**, its holder can **release it for the day** from **My planning**. Colleagues can then book it **for that day**, without changing the fixed assignment and without turning the desk into flex.
 
 ## What is this for?
 
-- Use fixed desks efficiently when holders are away all day.
-- Let colleagues book the desk **for that day only**.
-- Keep the static assignment: the next day the desk belongs to the holder again.
+- Let a colleague use a fixed desk for one day while you stay at the office.
+- Book another desk the same day, without declaring an absence.
+- Keep the assignment: the next day the desk is the holder’s again, unless they release it once more.
 
 This is **not**:
 
@@ -21,11 +19,11 @@ This is **not**:
 - **Static shape** on the floor plan (magnetism when placing) ;
 - the [Booking security view](./booking-security-day-view) (different map, different purpose).
 
-<CloudinaryAsset publicId="help/changelog/v3.5.33/static-desk-release-on-absence-en" kind="video" asGif width={640} gifFps={8} alt="Desk release on absence: booking on the building map" />
+Declaring **remote work**, **leave**, or **off-site** does **not** release the desk.
 
 ## Prerequisites (administration)
 
-**Both** of the following must be in place. If either is missing, nothing happens.
+**Both** of the following must be in place. If either is missing, the section does not appear.
 
 ### 1) Company option
 
@@ -39,47 +37,43 @@ On each relevant desk, check <P code="workplace:isReleasable" /> when editing th
 
 See also [Workplace](/entities/things/workplace#is-releasable).
 
-## For holder(s) — declare an absence
+## For holder(s) — release your desk
 
 1. Open <LIV code="personWorkingLocation:my-planning" />.
-2. For the day in question, choose **full day** (not half-day).
-3. Set a **working location** for absence: **codes** **OOO** (leave), **OFF** (off-site), or **REMOTE** (remote work).
+2. For the day in question, stay on **full day** (not half-day).
+3. Above the working location, **Release your desk** (or **Release your desks**) lists each releasable desk: its name, then the room, floor, and building.
+4. Choose **Release** on the desk to open for the day.
 
-The desk becomes a **desk released by absence** when **all** people assigned to that desk are away for the **entire** day with one of these **working location codes**.
+The **declared working location** does not change. You can stay at the office and book another desk the same day. Releasing one desk does not release the others.
 
-If several people share the same fixed desk, **everyone** must be away that day for the desk to be released.
+If several people are assigned to the same fixed desk, colleagues can book it only when **each** of them has released it for that day.
 
-Once release applies, a message lists which desks are available for colleagues to book that day.
+A desk with no name is shown as **Unnamed workstation**.
+
+## Take back
+
+On the same day, **Take back** removes the release: the desk is no longer offered for booking.
+
+If a colleague has already booked that desk, **Release** and **Take back** disappear. A note names who booked it and says their booking must be cancelled first. Changing the declared working location remains possible.
 
 ## For a colleague — book a released desk
 
 1. Open <LIV code="personWorkingLocation:my-planning" /> for the day you plan to come to the office.
 2. In a building where you may book, choose **Book a workstation**, then the **floor** you want.
-3. On the **building booking map**, spot **desks released by absence**: they appear in a **different shade of green** from free flex desks. There is **no legend** on the map — identify them by the desk colour.
+3. On the **building booking map**, released desks appear in a **different shade of green** from free flex desks. There is **no legend** on the map.
 4. Click the released desk and confirm the booking.
 
 You need booking rights in that building.
 
-## If a colleague already booked your desk
-
-While **someone else** has booked the released desk for that day:
-
-- you **cannot remove** your absence declaration (**working location** codes **OOO**, **OFF**, or **REMOTE**) ;
-- you **cannot** declare a return to the office that day ;
-- a message shows who booked the desk and that their booking must be cancelled first.
-
-The colleague's booking is kept: the holder cannot « take back » the desk by cancelling absence while the booking exists.
-
 ## Limits (current version)
 
 - **Full day only** — no release for half-days.
-- **No automatic relocation** of the colleague who booked if the holder returns.
+- **No automatic relocation** of the colleague who booked if the holder takes the desk back later.
 - **Flex desk** — if a desk is both flex and releasable, flex behaviour wins.
 - **Desk with no assignment** — already free permanently; out of scope here.
-- The fixed assignment is **not removed** — only that day's booking is opened to colleagues.
+- The fixed assignment is **not removed** — only that day’s booking is opened to colleagues.
 
 ## See also
 
-- [Workplace booking confirmation window](./workplace-booking-confirmation-window) — another Mon planning rule (confirmation window).
-- Guided scenario: [Desk release on absence](/entities/scenarios/static-desk-release-on-absence).
+- [Workplace booking confirmation window](./workplace-booking-confirmation-window) — another My planning rule (confirmation window).
 - Property pages: [Company](/entities/admin/company#enable-static-desk-release-on-absence) · [Workplace](/entities/things/workplace#is-releasable).

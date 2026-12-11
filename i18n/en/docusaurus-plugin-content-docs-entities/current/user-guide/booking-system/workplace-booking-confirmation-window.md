@@ -83,4 +83,4 @@ Again, desk and parking on the same day for the same person produce **one cancel
 ## See also
 
 - [User parking booking process](../parking-booking/user-parking-booking-process) — book a spot as an end user.
-- [Desk release on absence](./static-desk-release-on-absence) — another My planning rule (temporary sharing of a fixed desk).
+- [Release your desk](./static-desk-release-on-absence) — another My planning rule (sharing a fixed desk for the day).

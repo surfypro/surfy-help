@@ -18,4 +18,4 @@ Short filmed walkthroughs of the most useful flows. Each page includes the **vid
 | [Icon badge on an object type](./item-type-icon-badge-create) | Create a type with icon + badge strip (text / colors) |
 | [Create visual edges (object type)](./item-type-create-visual-edges) | Separate useful shape and display décor on an object type |
 | [Booking security view — from planning to day](./booking-security-day-view) | Locate security-profile bookings, then the colored day plan |
-| [Desk release on absence](./static-desk-release-on-absence) | Temporarily share a fixed desk when the holder is away all day |
+| [Release your desk](./static-desk-release-on-absence) | Release a fixed desk for the day from My planning |

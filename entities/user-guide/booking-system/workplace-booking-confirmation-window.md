@@ -83,4 +83,4 @@ Là encore, poste et parking du même jour pour la même personne donnent **un s
 ## Voir aussi
 
 - [Parcours de réservation de parking](../parking-booking/user-parking-booking-process) — réserver une place côté utilisateur.
-- [Libération de poste par absence](./static-desk-release-on-absence) — autre règle sur Mon planning (partage temporaire d'un poste fixe).
+- [Libérer son poste](./static-desk-release-on-absence) — autre règle sur Mon planning (partage d’un poste fixe pour la journée).

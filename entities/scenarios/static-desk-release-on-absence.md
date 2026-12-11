@@ -1,17 +1,15 @@
 ---
 sidebar_position: 9
-sidebar_label: Libération de poste par absence
+sidebar_label: Libérer son poste
 ---
 
-# Libération de poste par absence
+# Libérer son poste
 
-Partage temporaire d'un poste à affectation fixe : configuration entreprise + poste, absence journée entière du titulaire, réservation collègue sur la carte du bâtiment, puis blocage si le titulaire veut retirer son absence.
-
-<CloudinaryAsset publicId="help/changelog/v3.5.33/static-desk-release-on-absence-fr" kind="video" asGif width={640} gifFps={8} alt="Libération de poste par absence : configuration, absence, réservation et blocage" />
+Partage d’un poste fixe pour une journée : configuration entreprise et poste, libération depuis Mon planning, réservation par un collègue, reprise bloquée tant que cette réservation existe.
 
 ## Prérequis
 
-- Droits d'édition **entreprise** et **postes de travail** pour la configuration.
+- Droits d’édition **entreprise** et **postes de travail** pour la configuration.
 - <P code="company:enableStaticDeskReleaseOnAbsence" /> activé.
 - <P code="workplace:isReleasable" /> coché sur au moins un poste à affectation fixe (non flex).
 - Titulaire(s) avec affectation sur ce poste ; collègue avec droit de réservation dans le bâtiment.
@@ -20,36 +18,32 @@ Partage temporaire d'un poste à affectation fixe : configuration entreprise + p
 
 ### 1) Activer la libération (entreprise + poste)
 
-1. Ouvrez les propriétés de l'**entreprise** et activez <P code="company:enableStaticDeskReleaseOnAbsence" />.
+1. Ouvrez les propriétés de l’**entreprise** et activez <P code="company:enableStaticDeskReleaseOnAbsence" />.
 2. Éditez le **poste de travail** concerné et cochez <P code="workplace:isReleasable" />.
 
 Les deux réglages sont obligatoires.
 
-### 2) Déclarer une absence journée entière (titulaire)
+### 2) Libérer le poste (titulaire)
 
 1. Ouvrez <LIV code="personWorkingLocation:my-planning" />.
-2. Sur le jour voulu, passez en **journée entière**.
-3. Choisissez un **emplacement de travail** d'absence : **codes** **OOO** (congé), **OFF** (hors site) ou **REMOTE** (télétravail).
+2. Sur le jour voulu, restez en **journée entière**.
+3. Dans **Libérer votre poste de travail**, choisissez **Libérer**.
 
-Si toutes les personnes affectées au poste sont absentes toute la journée, le poste devient **libéré par absence**. Un message liste les postes concernés.
+Le lieu de travail déclaré ne change pas. Déclarer un télétravail, un congé ou un hors site ne libère pas le poste.
+
+Si plusieurs personnes sont affectées au même poste, chacune doit le libérer pour que les collègues puissent le réserver.
 
 ### 3) Réserver un poste libéré (collègue)
 
 1. Le collègue ouvre <LIV code="personWorkingLocation:my-planning" /> pour le même jour.
 2. Dans le bâtiment, il choisit **Réserver un poste de travail** puis un **étage**.
-3. Sur la carte, il repère les postes **libérés par absence** : **teinte de vert différente** des postes flex libres (sans légende sur la carte).
+3. Sur la carte, il repère les postes libérés : **teinte de vert différente** des postes flex libres (sans légende sur la carte).
 4. Il réserve le poste pour la journée.
 
-### 4) Blocage du retrait d'absence (titulaire)
+### 4) Reprendre, ou attendre l’annulation (titulaire)
 
-1. Tant que le collègue n'a pas annulé sa réservation, le titulaire rouvre <LIV code="personWorkingLocation:my-planning" />.
-2. S'il tente de retirer sa déclaration d'absence (codes d'**emplacement de travail** **OOO**, **OFF** ou **REMOTE**) ou de déclarer un retour au bureau, Surfy **refuse** et affiche un message (réservation en cours).
-3. Le titulaire voit **qui** a réservé son poste.
-
-## Gestes sans narration
-
-- Poste partagé par **plusieurs affectations** : libération seulement si **tous** les titulaires sont absents la journée entière.
-- Carte du bâtiment : postes **libérés par absence** vs flex libres — **couleurs distinctes** sur le plan (pas de légende).
+1. Tant qu’aucun collègue n’a réservé, **Reprendre** retire la libération.
+2. Si un collègue a réservé, **Libérer** et **Reprendre** disparaissent. La note indique qui a réservé et qu’il faut annuler cette réservation.
 
 ## Limites
 
@@ -58,4 +52,4 @@ Si toutes les personnes affectées au poste sont absentes toute la journée, le 
 
 ## Voir aussi
 
-- Guide : [Libération de poste par absence](/entities/user-guide/booking-system/static-desk-release-on-absence)
+- Guide : [Libérer son poste de travail](/entities/user-guide/booking-system/static-desk-release-on-absence)

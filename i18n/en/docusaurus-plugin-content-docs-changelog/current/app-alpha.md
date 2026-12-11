@@ -12,6 +12,13 @@ Most organizations’ day-to-day application remains at [https://app.surfy.pro](
 
 When a release goes to production, only **features** are moved to [What's New](./app.md); the **Fixed bugs** sections are **not** copied to production (they are for the test team during the alpha cycle). This page is then hidden by renaming it to `_app-alpha.md`.
 
+## December 11, 2026
+
+- <LIV code="personWorkingLocation:my-planning" /> — release your desk
+  - On a **full day**, a section lets you **release** a releasable desk for the day without changing your declared working location. You can stay at the office and book another desk.
+  - **Take back** disappears while a colleague has booked that desk. Declaring remote work or an absence does not release the desk.
+  - Guide: [Release your desk](/entities/user-guide/booking-system/static-desk-release-on-absence).
+
 ## November 30, 2026
 
 - People · Relations — org chart
