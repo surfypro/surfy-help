@@ -19,6 +19,9 @@ When a release goes to production, only **features** are moved to [What's New](.
   - **Take back** disappears while a colleague has booked that desk. Declaring remote work or an absence does not release the desk.
   - Guide: [Release your desk](/entities/user-guide/booking-system/static-desk-release-on-absence).
 
+- Space — cylinder size
+  - On a <OT code="room" />, <P code="room:cylinderDimension" /> (e.g. **30/40**) shows the cylinder size **exterior / interior** in millimetres. Visible on the space info card; editable from the full record.
+
 ## November 30, 2026
 
 - People · Relations — org chart
@@ -104,6 +107,7 @@ These items are listed for the test team on [app-alpha.surfy.pro](https://app-al
 They are **not** copied to the production changelog (`app.md`).
 
 - **Floor-plan image export**: organization **names** in the legend now show correctly on the exported image (no loading indicator instead of the name).
+- **Scenarios / building copy**: after creating a **scenario** (or copying a building), **doors** on the floor plan (Work Canvas) keep the **same swing side** as on the source building.
 
 ## October 23, 2026
 

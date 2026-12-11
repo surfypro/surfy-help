@@ -19,6 +19,9 @@ Lors d’une mise en production, seules les **nouveautés** sont reprises dans l
   - **Reprendre** disparaît tant qu’un collègue a réservé ce poste. Déclarer un télétravail ou une absence ne libère pas le poste.
   - Guide : [Libérer son poste de travail](/entities/user-guide/booking-system/static-desk-release-on-absence).
 
+- Espace — taille du cylindre
+  - Sur un <OT code="room" />, <P code="room:cylinderDimension" /> (ex. **30/40**) indique la taille du cylindre **extérieur / intérieur** en millimètres. Visible sur l’infocarte de l’espace ; éditable depuis la fiche complète.
+
 ## 30 Novembre 2026
 
 - Personnes · Relations — organigramme
@@ -104,6 +107,7 @@ Ces points sont listés pour l’équipe de test sur [app-alpha.surfy.pro](https
 Ils ne sont **pas** reportés dans le changelog production (`app.md`).
 
 - **Export image de plan** : les **noms d’organisations** de la légende s’affichent correctement sur l’image exportée (plus d’indicateur de chargement à la place du nom).
+- **Scénarios / copie de bâtiment** : après création d’un **scénario** (ou copie d’un bâtiment), les **portes** sur le plan (Work Canvas) conservent le **même sens** (même côté de battant) que sur le bâtiment source.
 
 ## 23 Octobre 2026
 
