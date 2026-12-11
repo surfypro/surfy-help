@@ -18,4 +18,4 @@ Courtes démonstrations filmées des parcours les plus utiles. Chaque page repre
 | [Badge sur une icône de type d'objet](./item-type-icon-badge-create) | Créer un type avec icône + bande badge (texte / couleurs) |
 | [Créer des arêtes visuelles (type d'objet)](./item-type-create-visual-edges) | Séparer forme utile et décor d'affichage sur un type d'objet |
 | [Vue sécurité réservation — du planning au jour](./booking-security-day-view) | Localiser les réservations des profils de sécurité, puis le plan coloré du jour |
-| [Libération de poste par absence](./static-desk-release-on-absence) | Partager temporairement un poste fixe quand le titulaire est absent toute la journée |
+| [Libérer son poste](./static-desk-release-on-absence) | Libérer un poste fixe pour la journée depuis Mon planning |

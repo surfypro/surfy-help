@@ -12,6 +12,13 @@ L’application utilisée au quotidien par la plupart des organisations reste su
 
 Lors d’une mise en production, seules les **nouveautés** sont reprises dans la page [Nouveautés](./app.md) ; les sections **Bugs résolus** ne sont **pas** reportées en production (elles servent à la vérification de l’équipe de test pendant le cycle alpha). Cette page est ensuite masquée en la renommant `_app-alpha.md`.
 
+## 11 Décembre 2026
+
+- <LIV code="personWorkingLocation:my-planning" /> — libérer son poste
+  - En **journée entière**, une section permet de **libérer** un poste libérable pour la journée sans changer le lieu de travail déclaré. On peut rester au bureau et réserver un autre poste.
+  - **Reprendre** disparaît tant qu’un collègue a réservé ce poste. Déclarer un télétravail ou une absence ne libère pas le poste.
+  - Guide : [Libérer son poste de travail](/entities/user-guide/booking-system/static-desk-release-on-absence).
+
 ## 30 Novembre 2026
 
 - Personnes · Relations — organigramme
