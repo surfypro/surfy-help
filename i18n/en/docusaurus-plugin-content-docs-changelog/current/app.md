@@ -1,5 +1,85 @@
 # What's New
 
+## November 18, 2026 - v3.5.75
+
+- <LSV code="building:dashboard" />
+  - **Typology groups** tab: on **Surface types by service**, **Distribution of surface types by service**, and **m²/PdT ratio per service**, **strike through a service** via the **Service** column header or by **clicking the service label** under the chart (table toolbar toggle, on by default; can be turned off). Restore via the column header. **Session report filter** — not saved across visits.
+  - You can still **strike through a series** (row) from the legend or the report data table.
+  - Step-by-step guide: [Building dashboard — typology group reports](/entities/user-guide/spaces/building-dashboard-room-type-group-reports).
+
+- Dimension comment — booking note
+  - On a <OT code="dimension" />, <P code="dimension:comment" /> shows an **informational note** under the desk booking button (My planning, booking for someone else, guest planning).
+  - Clearing the comment removes the note.
+  - Guide: [Dimension comment — booking note](/entities/user-guide/booking-system/dimension-comment-booking-note).
+
+- Associating a <OT code="dimension" /> with a <OT code="person" />
+  - On the person record, the dialog to pick an assignment layer to link used to show **only its name**, so homonyms (same name across types or buildings) were hard to tell apart.
+  - Each row now shows the **layer name**, its **layer type**, and when that type is linked to one or more buildings, the **building name(s)** — for example **East District < Neighborhoods < North Tower**.
+  - Lists and selectors that show an assignment layer use the same format.
+
+- Scenario → reference building sync
+  - New <LSV code="building:scenarioSync" /> view: from the **reference building**, pick a linked **scenario** to list **gaps** (creates, deletes, edits, different geometry) for spaces, desks, and objects.
+  - Then push scenario values to the reference **step by step**: for matching spaces, <P code="room:roomType" />, <P code="room:costCenter" />, then <P code="room:organization" />; for desks and objects, **position / rotation** first, then **properties** (e.g. type).
+  - Each step updates **all** matching items at once. Creates and deletes stay visible in the inventory; **space outlines** are listed but **not** applied in this version.
+
+- Typology group help (map filter)
+  - On the map filter **Typology groups**, the help (`?`) for a group shows a **table** (typology, area m², share %, desks) and a **pie chart** of area breakdown for the current perimeter (building or floor).
+
+- Floor plan view **Typology groups**
+  - New floor-plan display mode to view spaces by their **typology group**.
+
+- Data quality
+  - New view <LIV code="room:dq-room-floor-points-consistency" />: spaces whose floor does not match that of their points, with an action to reassign the points’ floor.
+  - On <LIV code="person:dq-only-associated-to-building" /> (people linked to a building with no other assignment), you can **filter the list by one or more buildings**.
+
+- Building reports
+  - New **Exceptional objects** report: object types with **1 to 4** occurrences on the selected buildings, with locations and the type photo.
+  - The **inventory** report now includes space **display names**.
+
+- Property selector
+  - When choosing table columns, you can **filter properties by name**.
+
+- Custom legends (plan export)
+  - An export legend can start with a **floor totals** block, then a **filters** block: choose a **family** (organizations, room types, typology groups, cost centers, or dimension / neighborhood) and the **properties** to show (e.g. desk count, area).
+  - For the chosen family, the legend **automatically** lists items **present on the floor** (no need to tick them one by one).
+  - You can add **dividers** and **freely reorder** legend items.
+  - Course: [Export a plan with a legend](/docs/courses/views/planexport).
+
+- <LSV code="building:building-pathfinding" />
+  - From a <OT code="building" /> record, choose an **origin** and a **destination** (spaces in that building), then follow the **3D route** on the building map.
+  - Available when <P code="company:enablePathfinding" /> is enabled for the company.
+  - **Admin**: you can **refresh navigation** for the building so **space connectors** between floors are taken into account; Surfy stays usable while the calculation runs.
+  - **Connectors mode** (off by default) highlights spaces and links tied to connectors, with **vertical lines** between floors. Colors follow the connector type (<OT code="roomConnectorType" /> and <OT code="segmentConnectorType" />); with no color set → **gray**. Edit colors on the type records.
+  - **Edit mode**: attach a **space connector** by clicking a space (dedicated drawer). The connector is no longer edited from the 2D floor-plan space card.
+  - In current-floor mode (with Edit mode off), clicking a space **centers the view** on that space.
+  - Guide: [Pathfinding — navigating inside a building](/entities/user-guide/floor-plan/pathfinding-campus).
+
+- <LIV code="building:3d-maplibre" />
+  - Start with building **volumes** (**Structure mode**), using the **name list** on the left.
+  - A click (or zoom on a building) enters **Building mode**: **read-only** 3D detail, with the **same floor controls** as the Pathfinding view (no route creation).
+  - Only one building at a time in Building mode; **zoom out** returns to Structure mode.
+  - The first time you enter **Building mode**, a **loading indicator** appears on the building pin / name, with **step detail** in the global loading indicator while the detail is not ready yet.
+  - When you **approach** a building, detail preparation can start **before** you click.
+  - Guide: [MapLibre 3D Map](/entities/user-guide/floor-plan/carte-3d-maplibre).
+
+- 3D room preview from the floor plan
+  - On a floor plan (<LIV code="floor:map" />), select a <OT code="room" />: at the bottom of its card, the **3D room preview** icon opens a panel on the right.
+  - You see **this room only** in 3D (shape + desks and objects inside), **without** neighboring rooms. Orbit the view with the mouse. **Read-only**: nothing on the plan is changed.
+  - Guide: [3D room preview](/entities/user-guide/floor-plan/room-3d-preview).
+  <CloudinaryAsset publicId="help/changelog/v3.5.55/room-3d-preview-en" kind="video" asGif width={640} gifFps={8} alt="3D room preview from the floor plan: card icon, right panel, single room only" />
+
+- Store new images on Azure (France)
+  - New company option <P code="company:storeNewImagesOnAzureBlobStorage" /> (company record). When enabled, **new** product image uploads are hosted in **France**. Display (sizes / previews) stays the same. Existing images are **not** migrated.
+  - Do not confuse this with <P code="company:proxyImages" />. Accepted formats when adding an image stay **unchanged** per upload path.
+  - Guide: [Store new images on Azure (France)](/entities/user-guide/company-store-new-images-on-azure-france).
+
+- Booking confirmation (desk and parking)
+  - The <P code="company:workplaceBookingConfirmationRange" /> window now applies to same-day **desk** and **parking** bookings (full-day or morning slots).
+  - A booking created **on the same day** (desk or parking) is **confirmed automatically**: no confirmation button appears for that booking.
+  - In <LIV code="personWorkingLocation:my-planning" />, you can confirm the **desk**, the **parking spot**, or **both in one click** when both still need confirmation for the same slot.
+  - Reminder and cancellation emails combine desk and parking into **one message** when they concern the same person on the same day.
+  - Guide: [Desk and parking booking confirmation](/entities/user-guide/booking-system/workplace-booking-confirmation-window).
+
 ## September 16, 2026 - v3.5.54
 
 - <LIV code="personWorkingLocation:booking-maps" />
