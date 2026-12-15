@@ -46,8 +46,6 @@ Voir aussi la fiche [Poste de travail](/entities/things/workplace#is-releasable)
 
 Le **lieu de travail déclaré** ne change pas. On peut rester au bureau et réserver un autre poste le même jour. Libérer un poste ne libère pas les autres.
 
-Si plusieurs personnes sont affectées au même poste fixe, le poste n’est réservable que lorsque **chacune** l’a libéré pour cette journée.
-
 Un poste sans nom s’affiche **Poste de travail sans nom**.
 
 ## Reprendre son poste
@@ -70,6 +68,8 @@ Vous devez disposer du droit de réservation dans le bâtiment concerné.
 - **Journée entière uniquement** : pas de libération sur une demi-journée.
 - **Pas de relocalisation automatique** du collègue qui a réservé si le titulaire reprend le poste plus tard.
 - **Poste flex** : si un poste est à la fois flex et libérable, le comportement flex prime.
+- **Poste partagé** : un poste coché <P code="workplace:isShared" /> n’apparaît **pas** dans la section de libération et ne peut pas être libéré, même s’il est aussi libérable.
+- **Bâtiment de référence uniquement** : seuls les postes des **bâtiments de référence** peuvent être libérés. Les postes situés dans un **scénario** (copie de bâtiment) ne sont pas proposés.
 - **Poste sans affectation** : déjà libre en permanence — hors périmètre de cette fonctionnalité.
 - L’affectation fixe **n’est pas supprimée** : seule la réservation du jour est ouverte aux collègues.
 

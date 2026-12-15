@@ -46,8 +46,6 @@ See also [Workplace](/entities/things/workplace#is-releasable).
 
 The **declared working location** does not change. You can stay at the office and book another desk the same day. Releasing one desk does not release the others.
 
-If several people are assigned to the same fixed desk, colleagues can book it only when **each** of them has released it for that day.
-
 A desk with no name is shown as **Unnamed workstation**.
 
 ## Take back
@@ -70,6 +68,8 @@ You need booking rights in that building.
 - **Full day only** — no release for half-days.
 - **No automatic relocation** of the colleague who booked if the holder takes the desk back later.
 - **Flex desk** — if a desk is both flex and releasable, flex behaviour wins.
+- **Shared desk** — a desk marked <P code="workplace:isShared" /> does **not** appear in the release section and cannot be released, even if it is also releasable.
+- **Reference buildings only** — only desks in **reference buildings** can be released. Desks in a **scenario** (building copy) are not offered.
 - **Desk with no assignment** — already free permanently; out of scope here.
 - The fixed assignment is **not removed** — only that day’s booking is opened to colleagues.
 

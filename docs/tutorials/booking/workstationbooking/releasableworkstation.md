@@ -34,3 +34,5 @@ Si son poste de travail est déclaré "libérable", celui ci est disponible à l
 La couleur du poste libérable et réservable est légèrement différente d'un poste réservable classique (vert clair) lors de la réservation des collaborateurs habilités.
 
 Le poste de travail libérable n'est pas réservable en demi-journée, ni les jours où la personne affectée au poste n'a pas déclaré son absence. Dans ces cas, il reste un poste à affectation fixe classique.
+
+Un **poste partagé** et un poste situé dans un **scénario** (copie de bâtiment) ne peuvent pas être libérés, même s’ils sont cochés libérables. Voir le guide [Libérer son poste de travail](/entities/user-guide/booking-system/static-desk-release-on-absence).

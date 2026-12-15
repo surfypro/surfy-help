@@ -36,3 +36,5 @@ If their workstation is declared "releasable", it becomes available for booking 
 The color of a releasable and bookable workstation is slightly different from a classic bookable workstation (light green) when booking by authorized collaborators.
 
 A releasable workstation cannot be booked for a half-day, nor on days when the person assigned to the workstation has not declared their absence. In those cases, it remains a classic fixed-assignment workstation.
+
+A **shared** desk and a desk in a **scenario** (building copy) cannot be released, even if marked releasable. See [Release your desk](/entities/user-guide/booking-system/static-desk-release-on-absence).
