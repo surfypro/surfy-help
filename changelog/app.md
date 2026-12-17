@@ -4,6 +4,44 @@ sidebar_position: 1
 
 # Nouveautés
 
+## 17 Décembre 2026 - v3.5.78
+
+- <LIV code="personWorkingLocation:my-planning" /> — libérer son poste
+  - En **journée entière**, une section permet de **libérer** un poste libérable pour la journée sans changer le lieu de travail déclaré. On peut rester au bureau et réserver un autre poste.
+  - **Reprendre** disparaît tant qu’un collègue a réservé ce poste. Déclarer un télétravail ou une absence ne libère pas le poste.
+  - Un **poste partagé** n’apparaît plus dans la section de libération et ne peut pas être libéré, même s’il est aussi marqué libérable.
+  - Seuls les postes des **bâtiments de référence** sont proposés ; les postes situés dans un **scénario** sont exclus.
+  - Guide : [Libérer son poste de travail](/entities/user-guide/booking-system/static-desk-release-on-absence).
+
+- Espace — taille du cylindre
+  - Sur un <OT code="room" />, <P code="room:cylinderDimension" /> (ex. **30/40**) indique la taille du cylindre **extérieur / intérieur** en millimètres. Visible sur l’infocarte de l’espace ; éditable depuis la fiche complète.
+
+- Personnes · Relations — organigramme
+  - Sur la fiche d’une <OT code="person" />, le panneau **Relations** propose un **organigramme** (lecture seule) centré sur la personne : les **supérieurs** au-dessus, les **subordonnés** en dessous.
+  - Basculez entre **Organigramme** et **Navigateur** hiérarchie. Élargissez l’arbre avec **+**, déplacez-vous et zoomez, **recentrez** sur la personne, et **ouvrez la fiche** d’une autre personne depuis une carte.
+  - Les relations hiérarchiques affichées dépendent de l’**orientation hiérarchique** configurée sur le <OT code="personToPersonType" />.
+  - Guide : [Organigramme personnes (Relations)](/entities/user-guide/human/person-relations-org-chart).
+
+- Boutons d’étage sans place libre (Mon planning)
+  - Dans <LIV code="personWorkingLocation:my-planning" />, lorsqu’un étage n’a **aucune place disponible** (poste ou parking), le bouton affiche **Aucun poste disponible** / **Aucun parking disponible**, puis **Voir les réservations au** *nom de l’étage*.
+  - Le bouton ouvre toujours le **même plan de réservation** de l’étage (le titre du tiroir suit « Voir les réservations… »).
+
+- Ordre d’affichage sur le plan de réservation
+  - Sur le **plan de réservation** (postes et parking), les **meubles** (tables, sièges, etc.) respectent le **même ordre d’empilement** que sur le plan d’étage classique : un siège ne passe plus au-dessus d’une table quand ce n’est pas le cas sur le plan classique.
+
+- <LIV code="personWorkingLocation:guest-planning" />
+  - Si la **date de début** de l’invité est postérieure à aujourd’hui, les jours proposés commencent à cette date et s’arrêtent à la **date de fin**, au lieu de commencer aujourd’hui.
+
+- Légendes personnalisées (export plan)
+  - Pour une famille de la légende, la propriété **Nom** liste chaque élément présent sur l’étage avec son **nom** et sa **couleur**, sans indicateur chiffré.
+
+- Copie de bâtiment et scénario
+  - Lors de la **copie** d’un bâtiment, vous pouvez inclure les **connecteurs** et les **affectations de personnes au bâtiment**.
+  - À la **création d’un scénario**, une option permet de **dupliquer les connecteurs**.
+
+- Import d’un fichier RH
+  - Mise à jour des personnes (identifiant, nom, e-mail, date d’arrivée), de leur responsable et des centres de coût à partir d’un fichier Excel. Les responsables absents du fichier sont signalés sans bloquer l’import.
+
 ## 18 Novembre 2026 - v3.5.75
 
 - <LSV code="building:dashboard" />

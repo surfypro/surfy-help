@@ -1,5 +1,43 @@
 # What's New
 
+## December 17, 2026 - v3.5.78
+
+- <LIV code="personWorkingLocation:my-planning" /> — release your desk
+  - On a **full day**, a section lets you **release** a releasable desk for the day without changing your declared working location. You can stay at the office and book another desk.
+  - **Take back** disappears while a colleague has booked that desk. Declaring remote work or an absence does not release the desk.
+  - A **shared desk** no longer appears in the release section and cannot be released, even if it is also marked releasable.
+  - Only desks in **reference buildings** are offered; desks in a **scenario** are excluded.
+  - Guide: [Release your desk](/entities/user-guide/booking-system/static-desk-release-on-absence).
+
+- Space — cylinder size
+  - On a <OT code="room" />, <P code="room:cylinderDimension" /> (e.g. **30/40**) shows the cylinder size **exterior / interior** in millimetres. Visible on the space info card; editable from the full record.
+
+- People · Relations — org chart
+  - On a <OT code="person" /> profile, the **Relations** panel offers a read-only **org chart** centered on that person: **managers** above, **reports** below.
+  - Switch between **Org chart** and the hierarchy **Browser**. Expand with **+**, pan and zoom, **recenter** on the person, and **open someone’s profile** from a card.
+  - Which hierarchical relationships appear depends on the **hierarchical orientation** set on the <OT code="personToPersonType" />.
+  - Guide: [People org chart (Relations)](/entities/user-guide/human/person-relations-org-chart).
+
+- Floor buttons with no free spot (My planning)
+  - In <LIV code="personWorkingLocation:my-planning" />, when a floor has **no free spot** (desk or parking), the button shows **No desk available** / **No parking available**, then **View bookings on** *floor name*.
+  - The button still opens the **same floor reservation map** (the drawer title follows “View bookings…”).
+
+- Display order on the reservation map
+  - On the **reservation map** (desks and parking), **furniture** (tables, chairs, etc.) follows the **same stacking order** as on the classic floor plan: a chair no longer appears above a table when it does not on the classic plan.
+
+- <LIV code="personWorkingLocation:guest-planning" />
+  - When the guest’s **start date** is after today, the proposed days begin on that date and stop at the **end date**, instead of starting today.
+
+- Custom legends (plan export)
+  - For a legend family, the **Name** property lists each item present on the floor with its **name** and **color**, without a numeric indicator.
+
+- Building copy and scenario
+  - When **copying** a building, you can include **connectors** and **people assigned to the building**.
+  - When **creating a scenario**, an option **duplicates the connectors**.
+
+- HR file import
+  - Update people (identifier, name, email, start date), their manager, and cost centers from an Excel file. Managers missing from the file are reported without blocking the import.
+
 ## November 18, 2026 - v3.5.75
 
 - <LSV code="building:dashboard" />
