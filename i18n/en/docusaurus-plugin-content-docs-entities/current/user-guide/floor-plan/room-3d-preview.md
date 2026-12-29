@@ -36,4 +36,5 @@ On a floor plan (<LIV code="floor:map" />), you can open a **read-only 3D previe
 
 ## See also
 
+- [Workplace plan texts and tooltips](/entities/user-guide/floor-plan/workplace-plan-texts-and-tooltips)
 - [Visual edges on an object type](/entities/user-guide/floor-plan/item-type-visual-edges)
