@@ -36,4 +36,5 @@ Sur le plan d'un étage (<LIV code="floor:map" />), vous pouvez ouvrir un **aper
 
 ## Voir aussi
 
+- [Textes plan et info-bulles des postes](/entities/user-guide/floor-plan/workplace-plan-texts-and-tooltips)
 - [Arêtes visuelles sur un type d'objet](/entities/user-guide/floor-plan/item-type-visual-edges)
