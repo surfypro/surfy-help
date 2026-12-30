@@ -12,7 +12,11 @@ Most organizations’ day-to-day application remains at [https://app.surfy.pro](
 
 When a release goes to production, only **features** are moved to [What's New](./app.md); the **Fixed bugs** sections are **not** copied to production (they are for the test team during the alpha cycle). This page is then hidden by renaming it to `_app-alpha.md`.
 
-## December 29, 2026 - v3.5.80
+## December 30, 2026 - v3.5.80
+
+- Setup of an interface to import collaborators from Lucca.
+  - The comparison shows the collaborator's <P code="person:picture" />.
+  - A photo presence mismatch appears in the updates.
 
 - Floor plan · Workplace texts and tooltips
   - **Workplace texts** now have two tabs: **Plan** (on-map labels) and **Tooltip** (content on **hover**), mirroring space texts.
