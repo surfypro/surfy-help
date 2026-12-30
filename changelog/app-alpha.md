@@ -12,7 +12,11 @@ L’application utilisée au quotidien par la plupart des organisations reste su
 
 Lors d’une mise en production, seules les **nouveautés** sont reprises dans la page [Nouveautés](./app.md) ; les sections **Bugs résolus** ne sont **pas** reportées en production (elles servent à la vérification de l’équipe de test pendant le cycle alpha). Cette page est ensuite masquée en la renommant `_app-alpha.md`.
 
-## 29 Décembre 2026 - v3.5.80
+## 30 Décembre 2026 - v3.5.80
+
+- Mise en place d'une interface permettant d'importer des collaborateurs depuis Lucca.
+  - Le comparatif affiche la <P code="person:picture" /> du collaborateur.
+  - Un écart de présence de photo apparaît dans les mises à jour.
 
 - Plan · Textes postes et info-bulles
   - Les **textes postes** proposent désormais deux onglets : **Plan** (libellés sur le plan) et **Info-bulle** (contenu au **survol** d’un poste), sur le même modèle que les textes des espaces.
